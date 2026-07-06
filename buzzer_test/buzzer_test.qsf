@@ -5,6 +5,8 @@ set_global_assignment -name VERILOG_FILE buzzer_test.v
 set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
 
 # ==========================================================================
-# Common Master Pin list for RZ-EasyFPGA
+# Board pin assignments — RZ-EasyFPGA (EP4CE6E22C8N)
+# To retarget, replace this source with your board's pin file and update
+# DEVICE above and FPGA_PART / CABLE in the Makefile.
 # ==========================================================================
-source ../common/rz_easyfpga_pins.tcl
+source ../boards/rz_easyfpga/pins.tcl

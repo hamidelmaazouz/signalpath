@@ -1,0 +1,9 @@
+1.492491e-01 01_parse.mlir
+2.166002e-01 02_canonicalize.mlir
+2.366190e-01 03_emit_sv.mlir
+1.412632e-01 04_synth.mlir
+2.190759e-01 05_bmc.mlir
+2.029381e-01 06_lec.mlir
+1.722982e-01 07_arcilator.mlir
+1.530769e-01 08_arc_dialect.mlir
+2.135739e-01 09_smt.mlir

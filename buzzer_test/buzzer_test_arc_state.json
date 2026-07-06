@@ -1,0 +1,46 @@
+[
+  {
+    "name": "buzzer_test",
+    "numStateBytes": 32,
+    "initialFnSym": "",
+    "finalFnSym": "",
+    "states": [
+      {
+        "name": "clk",
+        "offset": 24,
+        "numBits": 1,
+        "type": "input"
+      },
+      {
+        "name": "clk",
+        "offset": 25,
+        "numBits": 1,
+        "type": "wire"
+      },
+      {
+        "name": "clock_counter",
+        "offset": 26,
+        "numBits": 15,
+        "type": "register"
+      },
+      {
+        "name": "buzzer",
+        "offset": 29,
+        "numBits": 1,
+        "type": "register"
+      },
+      {
+        "name": "buzzer",
+        "offset": 30,
+        "numBits": 1,
+        "type": "wire"
+      },
+      {
+        "name": "buzzer",
+        "offset": 31,
+        "numBits": 1,
+        "type": "output"
+      }
+    ]
+  }
+]
